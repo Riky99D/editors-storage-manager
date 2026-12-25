@@ -4,10 +4,10 @@ Helps video editors on Windows 10 and 11 see what fills their drives, clean it s
 
 ## Download
 
-**[Editors Storage Manager 4.1](https://github.com/Riky99D/editors-storage-manager/raw/main/main/4.1/Editors-Storage-Manager-Setup.exe)**
+**[Editors Storage Manager 4.5](https://github.com/Riky99D/editors-storage-manager/raw/main/main/4.5/Editors-Storage-Manager-Setup.exe)**
 
-- Fixed: With the Glass effect off, the left panel now has a plain look too.
-- Fixed: If you click a page while a task is running, it now opens when the task finishes.
+- New: When an update is available, a notice now appears on every page and shows what is new.
+- New: You can now move pop-up boxes by dragging their title.
 
 **[Editors Storage Manager Beta (test version) 4.3](https://github.com/Riky99D/editors-storage-manager/raw/main/beta/4.3/Editors-Storage-Manager-Beta-Setup.exe)**
 
