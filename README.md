@@ -9,11 +9,9 @@ Helps video editors on Windows 10 and 11 see what fills their drives, clean it s
 - New: When an update is available, a notice now appears on every page and shows what is new.
 - New: You can now move pop-up boxes by dragging their title.
 
-**[Editors Storage Manager Beta (test version) 4.8](https://github.com/Riky99D/editors-storage-manager/raw/main/beta/4.8/Editors-Storage-Manager-Beta-Setup.exe)**
+**[Editors Storage Manager Beta (test version) 4.8.1](https://github.com/Riky99D/editors-storage-manager/raw/main/beta/4.8.1/Editors-Storage-Manager-Beta-Setup.exe)**
 
-- New: Get the Android app by scanning a QR code. Open Send Files and click Get the App.
-- New: The QR code for linking a phone is bigger and easier to scan. Click Refresh Code to get a new one.
-- Fixed: Beta 4.6 did not start.
+- Fixed: Setup can now repair the app when some of its files are missing.
 
 ## Android phone app
 
