@@ -16,12 +16,9 @@ Helps video editors on Windows 10 and 11 see what fills their drives, clean it s
 
 ## Android phone app
 
-**[ESM Beta (test version) 4.6](https://github.com/Riky99D/editors-storage-manager/raw/main/android-beta/4.6/ESM-Beta.apk)**
+**[ESM Beta (test version) 4.7](https://github.com/Riky99D/editors-storage-manager/raw/main/android-beta/4.7/ESM-Beta.apk)**
 
-- Link this phone with your PC and see its storage, clients and files.
-- Send files both ways, with no size limit.
-- Start scans and backups on the PC from here.
-- ESM now updates itself. See Settings.
+- New: Share a saved file to WhatsApp or any other app. Tap the share button beside it in Files.
 
 Needs Android 10 or later, and Editors Storage Manager Beta 4.6 or later on the PC.
 
