@@ -4,10 +4,13 @@ Helps video editors on Windows 10 and 11 see what fills their drives, clean it s
 
 ## Download
 
-**[Editors Storage Manager 4.5](https://github.com/Riky99D/editors-storage-manager/raw/main/main/4.5/Editors-Storage-Manager-Setup.exe)**
+**[Editors Storage Manager 5.0](https://github.com/Riky99D/editors-storage-manager/raw/main/main/5.0/Editors-Storage-Manager-Setup.exe)**
 
-- New: When an update is available, a notice now appears on every page and shows what is new.
-- New: You can now move pop-up boxes by dragging their title.
+- New: You can now link an Android phone. Open Send Files and click Link a Phone.
+- New: The app looks for updates each time it opens. Click Install to get one.
+- New: If the QR code for linking a phone has expired, click Refresh Code to get a new one.
+- New: Get the Android app by scanning a QR code. Open Send Files and click Get the App.
+- Fixed: Setup can now repair the app when some of its files are missing.
 
 **[Editors Storage Manager Beta (test version) 4.8.1](https://github.com/Riky99D/editors-storage-manager/raw/main/beta/4.8.1/Editors-Storage-Manager-Beta-Setup.exe)**
 
